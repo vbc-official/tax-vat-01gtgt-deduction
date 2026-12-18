@@ -1,0 +1,17 @@
+{
+  "name": "tax-vat-01gtgt-deduction",
+  "displayName": "Kê khai 01/GTGT và kiểm soát ngưỡng thanh toán 5 triệu NĐ 181/2025",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/tax-vat-01gtgt-deduction",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Kê khai 01/GTGT và kiểm soát ngưỡng thanh toán 5 triệu NĐ 181/2025 - lập tờ khai thuế GTGT Mẫu 01/GTGT theo Luật Thuế GTGT 48/2024/QH15 và Nghị định | AI Skill Thuế 2026",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill tax-vat-01gtgt-deduction cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho tax-vat-01gtgt-deduction"
+  ]
+}
